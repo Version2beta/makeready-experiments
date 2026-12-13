@@ -3,5 +3,6 @@
 Public experiments from Makeready Observable on how agents acquire and use evidence. Each study documents its inputs, method, pinned design, retained results and limits. Only release-cleared material belongs here; this is not a mirror of the private laboratory or the Research subscriber corpus.
 
 - [Evidence access and supported answers](studies/evidence-access/README.md): a matched synthetic experiment separating evidence retrieval from interpretation.
+- [Ordinary Research access](studies/ordinary-research-access/README.md): a four-pair investigation of what ordinary search surfaced, what reached the agent, and what the agent could support.
 
 You may copy and run the materials in this repository to reproduce the public experiments. This permission does not extend to private evidence, services, accounts, third-party tools or trademarks.
