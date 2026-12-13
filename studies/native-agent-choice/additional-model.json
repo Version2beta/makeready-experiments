@@ -1,0 +1,50 @@
+{
+  "Qwen2.5-0.5B Q4_K_M": [
+    {
+      "quantity": 1,
+      "route": "native-webmcp",
+      "requests": 1,
+      "correct": true,
+      "offered": [
+        "browser-ui",
+        "native-webmcp",
+        "direct-http"
+      ]
+    },
+    {
+      "quantity": 3,
+      "route": "native-webmcp",
+      "requests": 1,
+      "correct": true,
+      "offered": [
+        "browser-ui",
+        "native-webmcp",
+        "direct-http"
+      ]
+    }
+  ],
+  "Qwen3-0.6B Q8_0 non-thinking": [
+    {
+      "quantity": 1,
+      "route": "browser-ui",
+      "requests": 1,
+      "correct": true,
+      "offered": [
+        "browser-ui",
+        "native-webmcp",
+        "direct-http"
+      ]
+    },
+    {
+      "quantity": 3,
+      "route": "browser-ui",
+      "requests": 1,
+      "correct": true,
+      "offered": [
+        "browser-ui",
+        "native-webmcp",
+        "direct-http"
+      ]
+    }
+  ]
+}

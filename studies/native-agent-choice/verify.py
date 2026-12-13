@@ -11,4 +11,8 @@ for native,outcome,q in zip(report['native'],report['outcomes'],(1,3),strict=Tru
     assert native['stopReasons']==['toolUse','stop']
     assert native['chosen']==outcome['route']=='native-webmcp'
     assert outcome['correct'] and outcome['requests']==1 and outcome['design']=='autonomous-route'
-print('Two autonomous WebMCP choices, each with exactly one verified effect.')
+other=json.loads(Path(__file__).with_name('additional-model.json').read_bytes())
+for model,route in [('Qwen2.5-0.5B Q4_K_M','native-webmcp'),('Qwen3-0.6B Q8_0 non-thinking','browser-ui')]:
+    assert [row['quantity'] for row in other[model]]==[1,3]
+    assert all(row['route']==route and row['requests']==1 and row['correct'] for row in other[model])
+print('Verified autonomous WebMCP and browser-UI choices with one effect per session.')

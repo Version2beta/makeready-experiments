@@ -10,7 +10,11 @@ endpoint="http://127.0.0.1:$port"
 context=1024
 # Native Pi reserves 4096 tokens for context-estimation safety, independently of the 128-token answer cap.
 if [[ -n ${OBSERVABLE_PI_MODULES:-} ]]; then context=8192; fi
-"$server" --host 127.0.0.1 --port "$port" --alias qwen-local --jinja --threads 2 --ctx-size "$context" --n-gpu-layers 0 --model "$weights" > "$out/llama.log" 2>&1 &
+model_options=()
+if [[ ${OBSERVABLE_DISABLE_REASONING:-} == 1 ]]; then
+    model_options=(--chat-template-kwargs '{"enable_thinking":false}' --reasoning-budget 0)
+fi
+"$server" --host 127.0.0.1 --port "$port" --alias qwen-local --jinja --threads 2 --ctx-size "$context" --n-gpu-layers 0 --model "$weights" "${model_options[@]}" > "$out/llama.log" 2>&1 &
 pid=$!
 cleanup(){
     kill "$pid" 2>/dev/null || true
