@@ -14,3 +14,5 @@ jobs:
         working-directory: studies/evidence-access
       - run: python3 -B summarize.py
         working-directory: studies/ordinary-research-access
+      - run: python3 -B -m unittest -v test_study
+        working-directory: studies/evidence-pipeline

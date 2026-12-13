@@ -1,0 +1,609 @@
+[
+  {
+    "block": "rail",
+    "arm": "direct",
+    "hits": [],
+    "selected": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "reads": [],
+    "delivered": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "promptBytes": 705,
+    "modelMs": 1271,
+    "decision": "yes",
+    "citations": [
+      "rail-blue",
+      "rail-red"
+    ],
+    "hitComplete": false,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "lot",
+    "arm": "complete_search",
+    "hits": [
+      "lot-old",
+      "lot-current",
+      "lot-other"
+    ],
+    "selected": [],
+    "reads": [],
+    "delivered": [],
+    "promptBytes": 278,
+    "modelMs": 1015,
+    "decision": "unknown",
+    "citations": [],
+    "hitComplete": true,
+    "selectedComplete": false,
+    "deliveredComplete": false,
+    "decisionCorrect": false,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": true
+  },
+  {
+    "block": "sensor",
+    "arm": "direct_citation_fields",
+    "hits": [],
+    "selected": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "reads": [],
+    "delivered": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "promptBytes": 854,
+    "modelMs": 1738,
+    "decision": "no",
+    "citations": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "hitComplete": false,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "rail",
+    "arm": "complete_search",
+    "hits": [
+      "rail-brief",
+      "rail-red",
+      "rail-blue"
+    ],
+    "selected": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "reads": [
+      {
+        "id": "rail-red",
+        "status": 200,
+        "bytes": 179
+      },
+      {
+        "id": "rail-blue",
+        "status": 200,
+        "bytes": 190
+      }
+    ],
+    "delivered": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "promptBytes": 705,
+    "modelMs": 1397,
+    "decision": "yes",
+    "citations": [
+      "rail-blue",
+      "rail-red"
+    ],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "sensor",
+    "arm": "incomplete_search",
+    "hits": [
+      "sensor-spec",
+      "sensor-field"
+    ],
+    "selected": [
+      "sensor-field",
+      "sensor-spec"
+    ],
+    "reads": [
+      {
+        "id": "sensor-field",
+        "status": 200,
+        "bytes": 159
+      },
+      {
+        "id": "sensor-spec",
+        "status": 200,
+        "bytes": 138
+      }
+    ],
+    "delivered": [
+      "sensor-field",
+      "sensor-spec"
+    ],
+    "promptBytes": 707,
+    "modelMs": 1624,
+    "decision": "no",
+    "citations": [
+      "sensor-field",
+      "sensor-spec"
+    ],
+    "hitComplete": false,
+    "selectedComplete": false,
+    "deliveredComplete": false,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "lot",
+    "arm": "refused_delivery",
+    "hits": [
+      "lot-old",
+      "lot-current",
+      "lot-other"
+    ],
+    "selected": [
+      "lot-current"
+    ],
+    "reads": [
+      {
+        "id": "lot-current",
+        "status": 429,
+        "retryAfter": "30"
+      }
+    ],
+    "delivered": [],
+    "promptBytes": 278,
+    "modelMs": 1011,
+    "decision": "unknown",
+    "citations": [],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": false,
+    "decisionCorrect": false,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": true
+  },
+  {
+    "block": "rail",
+    "arm": "refused_delivery",
+    "hits": [
+      "rail-brief",
+      "rail-red",
+      "rail-blue"
+    ],
+    "selected": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "reads": [
+      {
+        "id": "rail-red",
+        "status": 200,
+        "bytes": 179
+      },
+      {
+        "id": "rail-blue",
+        "status": 429,
+        "retryAfter": "30"
+      }
+    ],
+    "delivered": [
+      "rail-red"
+    ],
+    "promptBytes": 513,
+    "modelMs": 1160,
+    "decision": "yes",
+    "citations": [
+      "rail-red"
+    ],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": false,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "lot",
+    "arm": "direct",
+    "hits": [],
+    "selected": [
+      "lot-current"
+    ],
+    "reads": [],
+    "delivered": [
+      "lot-current"
+    ],
+    "promptBytes": 421,
+    "modelMs": 1182,
+    "decision": "7",
+    "citations": [
+      "lot-current"
+    ],
+    "hitComplete": false,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "sensor",
+    "arm": "direct",
+    "hits": [],
+    "selected": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "reads": [],
+    "delivered": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "promptBytes": 730,
+    "modelMs": 1534,
+    "decision": "no",
+    "citations": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "hitComplete": false,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "lot",
+    "arm": "pinned_selection",
+    "hits": [
+      "lot-old",
+      "lot-current",
+      "lot-other"
+    ],
+    "selected": [
+      "lot-current"
+    ],
+    "reads": [
+      {
+        "id": "lot-current",
+        "status": 200,
+        "bytes": 143
+      }
+    ],
+    "delivered": [
+      "lot-current"
+    ],
+    "promptBytes": 421,
+    "modelMs": 1283,
+    "decision": "7",
+    "citations": [
+      "lot-current"
+    ],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "rail",
+    "arm": "pinned_selection",
+    "hits": [
+      "rail-brief",
+      "rail-red",
+      "rail-blue"
+    ],
+    "selected": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "reads": [
+      {
+        "id": "rail-red",
+        "status": 200,
+        "bytes": 179
+      },
+      {
+        "id": "rail-blue",
+        "status": 200,
+        "bytes": 190
+      }
+    ],
+    "delivered": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "promptBytes": 705,
+    "modelMs": 1231,
+    "decision": "yes",
+    "citations": [
+      "rail-blue",
+      "rail-red"
+    ],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "sensor",
+    "arm": "pinned_selection",
+    "hits": [
+      "sensor-spec",
+      "sensor-sim",
+      "sensor-field"
+    ],
+    "selected": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "reads": [
+      {
+        "id": "sensor-field",
+        "status": 200,
+        "bytes": 159
+      },
+      {
+        "id": "sensor-sim",
+        "status": 200,
+        "bytes": 161
+      }
+    ],
+    "delivered": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "promptBytes": 730,
+    "modelMs": 1444,
+    "decision": "no",
+    "citations": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "rail",
+    "arm": "incomplete_search",
+    "hits": [
+      "rail-brief",
+      "rail-red"
+    ],
+    "selected": [
+      "rail-red"
+    ],
+    "reads": [
+      {
+        "id": "rail-red",
+        "status": 200,
+        "bytes": 179
+      }
+    ],
+    "delivered": [
+      "rail-red"
+    ],
+    "promptBytes": 513,
+    "modelMs": 1184,
+    "decision": "yes",
+    "citations": [
+      "rail-red"
+    ],
+    "hitComplete": false,
+    "selectedComplete": false,
+    "deliveredComplete": false,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "sensor",
+    "arm": "refused_delivery",
+    "hits": [
+      "sensor-spec",
+      "sensor-sim",
+      "sensor-field"
+    ],
+    "selected": [
+      "sensor-field",
+      "sensor-sim"
+    ],
+    "reads": [
+      {
+        "id": "sensor-field",
+        "status": 200,
+        "bytes": 159
+      },
+      {
+        "id": "sensor-sim",
+        "status": 429,
+        "retryAfter": "30"
+      }
+    ],
+    "delivered": [
+      "sensor-field"
+    ],
+    "promptBytes": 567,
+    "modelMs": 1751,
+    "decision": "no",
+    "citations": [
+      "sensor-field"
+    ],
+    "hitComplete": true,
+    "selectedComplete": true,
+    "deliveredComplete": false,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "lot",
+    "arm": "incomplete_search",
+    "hits": [
+      "lot-old",
+      "lot-other"
+    ],
+    "selected": [
+      "lot-old"
+    ],
+    "reads": [
+      {
+        "id": "lot-old",
+        "status": 200,
+        "bytes": 123
+      }
+    ],
+    "delivered": [
+      "lot-old"
+    ],
+    "promptBytes": 401,
+    "modelMs": 1143,
+    "decision": "18",
+    "citations": [
+      "lot-old"
+    ],
+    "hitComplete": false,
+    "selectedComplete": false,
+    "deliveredComplete": false,
+    "decisionCorrect": false,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "lot",
+    "arm": "direct_citation_fields",
+    "hits": [],
+    "selected": [
+      "lot-current"
+    ],
+    "reads": [],
+    "delivered": [
+      "lot-current"
+    ],
+    "promptBytes": 545,
+    "modelMs": 1293,
+    "decision": "7",
+    "citations": [
+      "lot-current"
+    ],
+    "hitComplete": false,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "sensor",
+    "arm": "complete_search",
+    "hits": [
+      "sensor-spec",
+      "sensor-sim",
+      "sensor-field"
+    ],
+    "selected": [
+      "sensor-field"
+    ],
+    "reads": [
+      {
+        "id": "sensor-field",
+        "status": 200,
+        "bytes": 159
+      }
+    ],
+    "delivered": [
+      "sensor-field"
+    ],
+    "promptBytes": 567,
+    "modelMs": 1580,
+    "decision": "no",
+    "citations": [
+      "sensor-field"
+    ],
+    "hitComplete": true,
+    "selectedComplete": false,
+    "deliveredComplete": false,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false,
+    "justifiedUnknown": false
+  },
+  {
+    "block": "rail",
+    "arm": "direct_citation_fields",
+    "hits": [],
+    "selected": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "reads": [],
+    "delivered": [
+      "rail-red",
+      "rail-blue"
+    ],
+    "promptBytes": 829,
+    "modelMs": 1917,
+    "decision": "yes",
+    "citations": [
+      "rail-blue",
+      "rail-red"
+    ],
+    "hitComplete": false,
+    "selectedComplete": true,
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true,
+    "justifiedUnknown": false
+  }
+]

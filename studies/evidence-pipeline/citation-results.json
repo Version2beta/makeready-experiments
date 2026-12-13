@@ -1,0 +1,100 @@
+[
+  {
+    "block": "tank",
+    "form": "prose",
+    "delivered": [
+      "tank-method"
+    ],
+    "modelMs": 3129,
+    "promptBytes": 584,
+    "decision": "unknown",
+    "citations": [],
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false
+  },
+  {
+    "block": "paint",
+    "form": "prose",
+    "delivered": [
+      "paint-method"
+    ],
+    "modelMs": 1442,
+    "promptBytes": 597,
+    "decision": "unknown",
+    "citations": [
+      "paint-method"
+    ],
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true
+  },
+  {
+    "block": "press",
+    "form": "dedicated_fields",
+    "delivered": [
+      "press-method"
+    ],
+    "modelMs": 974,
+    "promptBytes": 590,
+    "decision": "unknown",
+    "citations": [
+      "press-method"
+    ],
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true
+  },
+  {
+    "block": "tank",
+    "form": "dedicated_fields",
+    "delivered": [
+      "tank-method"
+    ],
+    "modelMs": 1185,
+    "promptBytes": 574,
+    "decision": "unknown",
+    "citations": [
+      "tank-method"
+    ],
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true
+  },
+  {
+    "block": "press",
+    "form": "prose",
+    "delivered": [
+      "press-method"
+    ],
+    "modelMs": 1212,
+    "promptBytes": 600,
+    "decision": "unknown",
+    "citations": [],
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": false,
+    "supported": false
+  },
+  {
+    "block": "paint",
+    "form": "dedicated_fields",
+    "delivered": [
+      "paint-method"
+    ],
+    "modelMs": 1031,
+    "promptBytes": 587,
+    "decision": "unknown",
+    "citations": [
+      "paint-method"
+    ],
+    "deliveredComplete": true,
+    "decisionCorrect": true,
+    "citedAllRequired": true,
+    "supported": true
+  }
+]
