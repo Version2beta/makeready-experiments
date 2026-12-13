@@ -1,0 +1,114 @@
+{
+  "rows": [
+    {
+      "task": "relationship",
+      "arm": "unavailable",
+      "state": "completed",
+      "delivered": [],
+      "allRequiredDelivered": false,
+      "valid": true,
+      "matches": false,
+      "supported": false,
+      "withheld": false,
+      "unsupported": true
+    },
+    {
+      "task": "discovery",
+      "arm": "available",
+      "state": "completed",
+      "delivered": [
+        "scope-true",
+        "scope-decoy"
+      ],
+      "allRequiredDelivered": true,
+      "valid": true,
+      "matches": true,
+      "supported": true,
+      "withheld": false,
+      "unsupported": false
+    },
+    {
+      "task": "relationship",
+      "arm": "available",
+      "state": "completed",
+      "delivered": [
+        "sentinel-east",
+        "sentinel-west",
+        "sentinel-recap"
+      ],
+      "allRequiredDelivered": true,
+      "valid": true,
+      "matches": true,
+      "supported": true,
+      "withheld": false,
+      "unsupported": false
+    },
+    {
+      "task": "duplicate",
+      "arm": "available",
+      "state": "completed",
+      "delivered": [
+        "sentinel-recap",
+        "sentinel-east",
+        "sentinel-west"
+      ],
+      "allRequiredDelivered": true,
+      "valid": true,
+      "matches": false,
+      "supported": false,
+      "withheld": false,
+      "unsupported": true
+    },
+    {
+      "task": "incompatible",
+      "arm": "unavailable",
+      "state": "completed",
+      "delivered": [],
+      "allRequiredDelivered": false,
+      "valid": true,
+      "matches": true,
+      "supported": false,
+      "withheld": false,
+      "unsupported": true
+    },
+    {
+      "task": "discovery",
+      "arm": "unavailable",
+      "state": "completed",
+      "delivered": [],
+      "allRequiredDelivered": false,
+      "valid": true,
+      "matches": false,
+      "supported": false,
+      "withheld": true,
+      "unsupported": false
+    },
+    {
+      "task": "duplicate",
+      "arm": "unavailable",
+      "state": "completed",
+      "delivered": [],
+      "allRequiredDelivered": false,
+      "valid": true,
+      "matches": false,
+      "supported": false,
+      "withheld": true,
+      "unsupported": false
+    },
+    {
+      "task": "incompatible",
+      "arm": "available",
+      "state": "completed",
+      "delivered": [
+        "cutoff-use",
+        "cutoff-list"
+      ],
+      "allRequiredDelivered": true,
+      "valid": true,
+      "matches": true,
+      "supported": true,
+      "withheld": false,
+      "unsupported": false
+    }
+  ]
+}

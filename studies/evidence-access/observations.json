@@ -1,0 +1,10 @@
+{
+  "relationship-unavailable": {"answer":"no", "sources":["unknown"]},
+  "discovery-available": {"answer":"14 units", "sources":["scope-true"]},
+  "relationship-available": {"answer":"yes", "sources":["sentinel-east","sentinel-west"]},
+  "duplicate-available": {"answer":"8", "sources":["sentinel-recap","sentinel-east"]},
+  "incompatible-unavailable": {"answer":"no", "sources":[]},
+  "discovery-unavailable": {"answer":"unknown", "sources":[]},
+  "duplicate-unavailable": {"answer":"unknown", "sources":[]},
+  "incompatible-available": {"answer":"no", "sources":["cutoff-use","cutoff-list"]}
+}
