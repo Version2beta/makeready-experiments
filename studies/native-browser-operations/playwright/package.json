@@ -1,0 +1,6 @@
+{
+  "name": "observable-linux-browser-engines",
+  "private": true,
+  "type": "module",
+  "dependencies": {"playwright": "1.66.0"}
+}

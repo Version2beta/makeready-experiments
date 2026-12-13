@@ -1,0 +1,38 @@
+[
+  {
+    "route": "browser-ui",
+    "quantity": 2,
+    "matched": true,
+    "requests": 1
+  },
+  {
+    "route": "native-webmcp",
+    "quantity": 2,
+    "matched": true,
+    "requests": 1
+  },
+  {
+    "route": "direct-http",
+    "quantity": 2,
+    "matched": true,
+    "requests": 1
+  },
+  {
+    "route": "direct-http",
+    "quantity": 4,
+    "matched": true,
+    "requests": 1
+  },
+  {
+    "route": "native-webmcp",
+    "quantity": 4,
+    "matched": true,
+    "requests": 1
+  },
+  {
+    "route": "browser-ui",
+    "quantity": 4,
+    "matched": true,
+    "requests": 1
+  }
+]
