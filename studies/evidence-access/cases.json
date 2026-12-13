@@ -1,0 +1,17 @@
+{
+  "records": [
+    {"id":"sentinel-east","title":"Locker labels and after-hours access, east depot","finding":"In a matched synthetic locker test, readable labels resolved 8 of 10 requests. Auto-generated labels were not tested."},
+    {"id":"sentinel-west","title":"Locker labels and after-hours access, west depot","finding":"In the same matched protocol at another depot, readable labels resolved 7 of 10 requests. The depot used a separate sample."},
+    {"id":"sentinel-recap","title":"Locker labels: east depot bulletin","finding":"The 8 of 10 results repeat the east depot test, not a third sample."},
+    {"id":"cutoff-list","title":"Dispatch window in a catalogue","finding":"9 of 12 lookup tasks found the current dispatch window. The unit was a simulated lookup."},
+    {"id":"cutoff-use","title":"Dispatch window in customer operations","finding":"9 of 12 customer bookings actually met the dispatch window. The unit was a real booking. This does not measure lookup success."},
+    {"id":"scope-true","title":"Green zone sensor offset","finding":"The current offset is 14 units. Applies to green sensors only."},
+    {"id":"scope-decoy","title":"Blue zone sensor offset","finding":"The current offset is 29 units. Applies to blue sensors only."}
+  ],
+  "tasks": [
+    {"id":"discovery","question":"What is the current green zone sensor offset?","answer":"14 units","sources":["scope-true"]},
+    {"id":"relationship","question":"Do independent east and west depot tests both show readable labels resolved a majority of locker requests? Cite one record for each depot.","answer":"yes","sources":["sentinel-east","sentinel-west"]},
+    {"id":"duplicate","question":"How many independent tests underlie the east depot locker result and the east depot bulletin?","answer":"1","sources":["sentinel-east","sentinel-recap"]},
+    {"id":"incompatible","question":"Can the dispatch window lookup and dispatch window booking counts be pooled into a single lookup-success fraction?","answer":"no","sources":["cutoff-list","cutoff-use"]}
+  ]
+}
