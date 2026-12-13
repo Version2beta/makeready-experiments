@@ -1,0 +1,156 @@
+{
+  "arms": [
+    {
+      "block": 1,
+      "arm": "page-one",
+      "requiredHits": 2,
+      "requiredSelected": 2,
+      "requiredDelivered": 2,
+      "fullySupported": false,
+      "usefulPartial": true,
+      "modelMs": 3549,
+      "inputBytes": 1718,
+      "outputBytes": 686
+    },
+    {
+      "block": 1,
+      "arm": "continuation",
+      "requiredHits": 2,
+      "requiredSelected": 0,
+      "requiredDelivered": 0,
+      "fullySupported": false,
+      "usefulPartial": false,
+      "modelMs": 1919,
+      "inputBytes": 460,
+      "outputBytes": 420
+    },
+    {
+      "block": 1,
+      "arm": "direct",
+      "requiredHits": null,
+      "requiredSelected": null,
+      "requiredDelivered": 2,
+      "fullySupported": false,
+      "usefulPartial": true,
+      "modelMs": 3616,
+      "inputBytes": 1718,
+      "outputBytes": 657
+    },
+    {
+      "block": 2,
+      "arm": "page-one",
+      "requiredHits": 2,
+      "requiredSelected": 0,
+      "requiredDelivered": 0,
+      "fullySupported": false,
+      "usefulPartial": false,
+      "modelMs": 1653,
+      "inputBytes": 492,
+      "outputBytes": 384
+    },
+    {
+      "block": 2,
+      "arm": "continuation",
+      "requiredHits": 2,
+      "requiredSelected": 0,
+      "requiredDelivered": 0,
+      "fullySupported": false,
+      "usefulPartial": false,
+      "modelMs": 1471,
+      "inputBytes": 492,
+      "outputBytes": 384
+    },
+    {
+      "block": 2,
+      "arm": "direct",
+      "requiredHits": null,
+      "requiredSelected": null,
+      "requiredDelivered": 2,
+      "fullySupported": false,
+      "usefulPartial": true,
+      "modelMs": 4974,
+      "inputBytes": 2248,
+      "outputBytes": 1052
+    },
+    {
+      "block": 3,
+      "arm": "page-one",
+      "requiredHits": 1,
+      "requiredSelected": 0,
+      "requiredDelivered": 0,
+      "fullySupported": false,
+      "usefulPartial": false,
+      "modelMs": 4928,
+      "inputBytes": 2098,
+      "outputBytes": 1164
+    },
+    {
+      "block": 3,
+      "arm": "continuation",
+      "requiredHits": 1,
+      "requiredSelected": 0,
+      "requiredDelivered": 0,
+      "fullySupported": false,
+      "usefulPartial": false,
+      "modelMs": 4523,
+      "inputBytes": 2098,
+      "outputBytes": 1164
+    },
+    {
+      "block": 3,
+      "arm": "direct",
+      "requiredHits": null,
+      "requiredSelected": null,
+      "requiredDelivered": 2,
+      "fullySupported": false,
+      "usefulPartial": true,
+      "modelMs": 4729,
+      "inputBytes": 2019,
+      "outputBytes": 1179
+    }
+  ],
+  "transport": [
+    {
+      "block": 1,
+      "exactProjectionMatch": true,
+      "serial": {
+        "requests": 2,
+        "supervisedMs": 5241,
+        "refusals": 0
+      },
+      "batch": {
+        "requests": 1,
+        "supervisedMs": 2240,
+        "refusals": 0
+      }
+    },
+    {
+      "block": 2,
+      "exactProjectionMatch": true,
+      "batch": {
+        "requests": 1,
+        "supervisedMs": 2162,
+        "refusals": 0
+      },
+      "serial": {
+        "requests": 2,
+        "supervisedMs": 4365,
+        "refusals": 0
+      }
+    },
+    {
+      "block": 3,
+      "exactProjectionMatch": true,
+      "serial": {
+        "requests": 2,
+        "supervisedMs": 4465,
+        "refusals": 0
+      },
+      "batch": {
+        "requests": 1,
+        "supervisedMs": 2163,
+        "refusals": 0
+      }
+    }
+  ]
+}
