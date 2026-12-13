@@ -1,0 +1,74 @@
+{
+  "outcomes": [
+    {
+      "design": "autonomous-route",
+      "route": "native-webmcp",
+      "quantity": 1,
+      "requests": 1,
+      "correct": true
+    },
+    {
+      "design": "autonomous-route",
+      "route": "native-webmcp",
+      "quantity": 3,
+      "requests": 1,
+      "correct": true
+    }
+  ],
+  "native": [
+    {
+      "quantity": 1,
+      "offered": [
+        "browser-ui",
+        "native-webmcp",
+        "direct-http"
+      ],
+      "chosen": "native-webmcp",
+      "proposals": 1,
+      "generations": 2,
+      "requests": [
+        {
+          "cap": 128,
+          "stream": true,
+          "offered": 3
+        },
+        {
+          "cap": 128,
+          "stream": true,
+          "offered": 3
+        }
+      ],
+      "stopReasons": [
+        "toolUse",
+        "stop"
+      ]
+    },
+    {
+      "quantity": 3,
+      "offered": [
+        "browser-ui",
+        "native-webmcp",
+        "direct-http"
+      ],
+      "chosen": "native-webmcp",
+      "proposals": 1,
+      "generations": 2,
+      "requests": [
+        {
+          "cap": 128,
+          "stream": true,
+          "offered": 3
+        },
+        {
+          "cap": 128,
+          "stream": true,
+          "offered": 3
+        }
+      ],
+      "stopReasons": [
+        "toolUse",
+        "stop"
+      ]
+    }
+  ]
+}

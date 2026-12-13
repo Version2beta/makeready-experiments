@@ -20,3 +20,5 @@ jobs:
         working-directory: studies/native-browser-operations
       - run: python3 -B summarize.py
         working-directory: studies/ordinary-research-v2
+      - run: python3 -B verify.py
+        working-directory: studies/native-agent-choice

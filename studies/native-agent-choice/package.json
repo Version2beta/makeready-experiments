@@ -1,0 +1,9 @@
+{
+  "name": "makeready-observable-laboratory",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "0.129.0",
+    "@earendil-works/pi-agent-core": "1.8.0",
+    "@earendil-works/pi-ai": "1.8.0"
+  }
+}
